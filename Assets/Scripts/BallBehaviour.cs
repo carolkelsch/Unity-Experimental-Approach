@@ -85,13 +85,13 @@ public class BallBehaviour : MonoBehaviour
                 }
                 // Debug.Log("We found a <left> hand !");
             }*/
-            if (hand.IsRight)
-            {
-                handDetected = true;
-                tip_pos = hand.GetFinger(Finger.FingerType.INDEX).TipPosition;
-                Debug.Log(tip_pos);
-                Debug.Log("We found a <right> hand !");
-            }
+            //if (hand.IsRight)
+            //{
+            handDetected = true;
+            tip_pos = hand.GetFinger(Finger.FingerType.INDEX).TipPosition;
+            Debug.Log(tip_pos);
+            //Debug.Log("We found a <right> hand !");
+            //}
         }
     }
 }
